@@ -23,16 +23,30 @@ Vision Pro:
 
   - Timer for 25-minute work sessions
   - Timer for 5-minute breaks
+  - **Three timer modes:**
+    - **Normal** — 25 min work / 5 min break (classic Pomodoro)
+    - **Initial Boost** — First cycle 50/10, then 25/5
+    - **Lock In** — 50 min work / 10 min break (deep focus)
+  - **Theme support:** Light, Dark, or follow System setting
+  - **Notifications** for work/break completion (configurable)
+  - **Sound & Vibration** feedback for phase transitions and interactions
+  - **Haptic feedback** on button taps
+  - **Background persistence** — timer survives app close/reopen
+  - **Settings pane** with tab navigation (Timer / Settings)
+  - **Restart button** to quickly reset the timer
   - Simple and intuitive interface
   - Reminders on pause time
   - Background App Refresh
+  - **Live Activities** (placeholder, coming soon)
 
 ### Usage:
 
 - Start the app and begin a work session by touching the screen
 - Work on your task without any distractions during the set time
 - Take a break when the timer goes off
-- Repeat the cycle to stay focused and productive
+- Tap the screen again to start the next cycle
+- Use the **Settings** tab to customize theme, timer mode, notifications, and haptics
+- Tap the **restart button** (top-right) to reset the timer at any time
 
 ### Note:
 This is my first attempt at creating a Pomodoro app, and I'm excited to share it with you. 
