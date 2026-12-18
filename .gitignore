@@ -1,0 +1,22 @@
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+
+# Breakpoints
+*.xcuserstate
+*.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.swiftpm
+Packages/
+Package.resolved
+
+# Accidental build outputs, etc.
+build/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Local agent context
+.agent_context/
